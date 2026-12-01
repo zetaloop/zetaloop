@@ -1,16 +1,16 @@
 {
-    "version": "1.10.5",
+    "version": "1.11.0",
     "description": "Update binaries installed by go install",
     "homepage": "https://github.com/nao1215/gup",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/nao1215/gup/releases/download/v1.10.5/gup_1.10.5_windows_amd64.zip",
-            "hash": "e265f132607eef3f0397e63fa14a4b3aa1d0b1eb7470695ee359a0400f32b000"
+            "url": "https://github.com/nao1215/gup/releases/download/v1.11.0/gup_1.11.0_windows_amd64.zip",
+            "hash": "b3abc503052c56068dae2170be5fae3cabf124bcb692d39f87de0ed70a14d9c9"
         },
         "arm64": {
-            "url": "https://github.com/nao1215/gup/releases/download/v1.10.5/gup_1.10.5_windows_arm64.zip",
-            "hash": "d536ad71cdd5b2580121ddc32ec4b495cad9fdcfff2198ec0602951b5d11f94c"
+            "url": "https://github.com/nao1215/gup/releases/download/v1.11.0/gup_1.11.0_windows_arm64.zip",
+            "hash": "ceca4326622669364f3986084f3067ec76db57d0dc6bbf7c33046c1baf498e25"
         }
     },
     "bin": "gup.exe",
