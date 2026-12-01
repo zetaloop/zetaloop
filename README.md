@@ -91,6 +91,7 @@ nix registry add zetaloop github:zetaloop/zetaloop</code></pre></summary>
 - `flare-floss` <kbd>scoop</kbd> <kbd>brew</kbd> [mandiant/flare-floss](https://github.com/mandiant/flare-floss)
 - `detect-it-easy` <kbd>scoop</kbd> <kbd>brew</kbd> [horsicq/Detect-It-Easy](https://github.com/horsicq/Detect-It-Easy)
 - `pixpin` <kbd>scoop</kbd> (Freeware)
+- `antigravity`/`antigravity-cli` <kbd>scoop</kbd> use zsh by default
 - `notepadplusplus` <kbd>scoop</kbd> with windows 11 context menu
 - `vscode` <kbd>scoop</kbd> with proper identity and windows 11 context menu
 - Fonts <kbd>scoop</kbd> <kbd>brew</kbd> <kbd>nix</kbd>
