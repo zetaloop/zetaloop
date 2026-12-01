@@ -1,11 +1,11 @@
 {
-    "version": "2.56.1.windows.1",
+    "version": "2.56.1.windows.2",
     "description": "Chinese language pack for Git for Windows",
     "homepage": "https://github.com/zkl2333/git-for-windows-zh",
     "license": "MIT",
     "depends": "main/git",
-    "url": "https://github.com/zkl2333/git-for-windows-zh/releases/download/v2.56.1.windows.1/build-2.56.1.windows.1.zip",
-    "hash": "37dd2b32c02f00778fccc9fbddccbe4626c3f11f883f99605e66592a6a53bae5",
+    "url": "https://github.com/zkl2333/git-for-windows-zh/releases/download/v2.56.1.windows.2/build-2.56.1.windows.2.zip",
+    "hash": "5a96b92d36e735e34e7269c715e2b916a832aa73abf68e1a6b44fd0b5f55feee",
     "env_set": {
         "GIT_TEXTDOMAINDIR": "$dir\\mingw64\\share\\locale",
         "GITK_MSGSDIR": "$dir\\mingw64\\share\\gitk\\lib\\msgs"
