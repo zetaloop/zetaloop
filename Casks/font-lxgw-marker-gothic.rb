@@ -1,6 +1,6 @@
 cask "font-lxgw-marker-gothic" do
-  version "1.012"
-  sha256 "a1cdbc3471db7390f2358ce18db173aa21906f67652434bf9beae61911201da1"
+  version "1.013"
+  sha256 "331b98db22a174d06e9a7d554744322ec1879ef3dc1dba37242b3ad74c7d1d0f"
 
   url "https://github.com/lxgw/LxgwMarkerGothic/releases/download/v#{version}/LxgwMarkerGothic-v#{version}.zip"
   name "LXGW Marker Gothic"
