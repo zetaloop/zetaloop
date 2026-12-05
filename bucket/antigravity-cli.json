@@ -1,5 +1,5 @@
 {
-    "version": "1.5.23",
+    "version": "1.5.25",
     "description": "The terminal-first surface to interact with Antigravity agents.",
     "homepage": "https://antigravity.google/product/antigravity-cli",
     "license": {
@@ -8,12 +8,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.23-4790387785728000/windows-x64/cli_windows_x64.exe#/antigravity-cli.exe",
-            "hash": "sha512:8c87ca1fa199422588b0de45d246f959e37afc070093c3e31a0961b74ab687039d605f182ac1cbd8b1af14413f0546074b96319d58e8900246c324d060199cdd"
+            "url": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.25-4542227695927296/windows-x64/cli_windows_x64.exe#/antigravity-cli.exe",
+            "hash": "sha512:e1fed5a7e87a1235822a3714f898481bffa0597be98fa72bc6b1fce7e31930daf1b0d47c1d6ba949202d8853862551b3c9ab382d7c935a7af0e1d0bbc646f2e5"
         },
         "arm64": {
-            "url": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.23-4790387785728000/windows-arm/cli_windows_arm64.exe#/antigravity-cli.exe",
-            "hash": "sha512:7af4453ad70175783a99074e3e969f16be94767ee5e365f48444ed6c159b03054c6970b1d24847a3439af8e60e306f4de128e2e4a7e270c2290130c975e4278a"
+            "url": "https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.25-4542227695927296/windows-arm/cli_windows_arm64.exe#/antigravity-cli.exe",
+            "hash": "sha512:c8483184c71401b8dd8aff99e4fa5cefe0b927cc0cae5e872a023ca2628ed6e6d886f1884a307dab6e824c4cd4dbe01a36176135d72aebed717d48da15f1d401"
         }
     },
     "installer": {
