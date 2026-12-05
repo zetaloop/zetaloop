@@ -1,11 +1,11 @@
 {
-    "version": "1.012",
+    "version": "1.013",
     "description": "LXGW Marker Gothic Chinese display font",
     "homepage": "https://github.com/lxgw/LxgwMarkerGothic",
     "license": "OFL-1.1",
-    "url": "https://github.com/lxgw/LxgwMarkerGothic/releases/download/v1.012/LxgwMarkerGothic-v1.012.zip",
-    "hash": "a1cdbc3471db7390f2358ce18db173aa21906f67652434bf9beae61911201da1",
-    "extract_dir": "LxgwMarkerGothic-v1.012/fonts/ttf",
+    "url": "https://github.com/lxgw/LxgwMarkerGothic/releases/download/v1.013/LxgwMarkerGothic-v1.013.zip",
+    "hash": "331b98db22a174d06e9a7d554744322ec1879ef3dc1dba37242b3ad74c7d1d0f",
+    "extract_dir": "LxgwMarkerGothic-v1.013/fonts/ttf",
     "installer": {
         "script": [
             "Copy-Item (Join-Path (Find-BucketDirectory $bucket -Root) \"scripts\\install-fonts.ps1\") $dir -ErrorAction Stop",
