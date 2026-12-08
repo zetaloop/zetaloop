@@ -1,6 +1,6 @@
 cask "scimxx" do
-  version "0.1.0"
-  sha256 "e2a9f53196f42d89fb9e74d9e05edefc18e61588c0b9f4da8c6f18e248448645"
+  version "0.1.1"
+  sha256 "260a7f5653cd74b9e52f646d84a8503ed9cb1a869650aea47e92c415d7f21859"
 
   url "https://github.com/zetaloop/SCIMxx/releases/download/v#{version}/scimxx-v#{version}-macos-arm64e.tar.gz"
   name "SCIMxx"
