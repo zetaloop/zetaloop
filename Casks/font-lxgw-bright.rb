@@ -4,7 +4,7 @@ cask "font-lxgw-bright" do
 
   url "https://github.com/lxgw/LxgwBright/releases/download/#{version}/LXGWBright.7z"
   name "LXGW Bright"
-  desc "LXGW Bright CJK sans-serif font family"
+  desc "Merged typeface of Ysabeau and LXGW WenKai"
   homepage "https://github.com/lxgw/LxgwBright"
 
   livecheck do

@@ -16,7 +16,7 @@ mkFont {
   };
 
   meta = {
-    description = "Expressive variable type superfamily for code";
+    description = "Monospaced variable font family for code";
     homepage = "https://monaspace.githubnext.com/";
     license = lib.licenses.ofl;
   };

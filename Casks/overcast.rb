@@ -7,7 +7,7 @@ cask "overcast" do
 
   url "https://github.com/zetaloop/overcast/releases/download/v#{version}/overcast-#{arch}-apple-darwin"
   name "Overcast"
-  desc "Proxy orchestration across Xray, sing-box, and Mihomo"
+  desc "Proxy orchestrator for Xray, sing-box, and Mihomo"
   homepage "https://github.com/zetaloop/overcast"
 
   livecheck do

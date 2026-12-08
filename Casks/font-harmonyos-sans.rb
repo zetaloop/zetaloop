@@ -4,7 +4,7 @@ cask "font-harmonyos-sans" do
 
   url "https://alliance-communityfile-drcn.dbankcdn.com/FileServer/getFile/cmtyManage/011/111/111/0000000000011111111.20260627152129.89276966309836366526585265125586:50001231000000:2800:A0161E048334FE0271F9F5ECBBD5070D17381C7846125F4D7109DBC7B532C715.zip?needInitFileName=true"
   name "HarmonyOS Sans"
-  desc "HarmonyOS Sans font families"
+  desc "Multi-script sans-serif font families"
   homepage "https://developer.huawei.com/consumer/cn/design/resource/"
 
   livecheck do

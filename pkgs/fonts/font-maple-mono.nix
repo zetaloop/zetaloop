@@ -16,7 +16,7 @@ mkFont {
   };
 
   meta = {
-    description = "Rounded monospace font with ligatures";
+    description = "Rounded monospaced coding font with ligatures";
     homepage = "https://font.subf.dev/";
     license = lib.licenses.ofl;
   };

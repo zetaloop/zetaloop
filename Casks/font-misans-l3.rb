@@ -4,7 +4,7 @@ cask "font-misans-l3" do
 
   url "https://hyperos.mi.com/font-download/MiSans_L3.zip"
   name "MiSans L3"
-  desc "MiSans GB 18030-2022 Level 3 rare-character font"
+  desc "GB 18030-2022 Level 3 rare-character Chinese font"
   homepage "https://hyperos.mi.com/font/rare-word/"
 
   livecheck do

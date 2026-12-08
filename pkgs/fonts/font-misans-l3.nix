@@ -24,7 +24,7 @@ mkFont {
   };
 
   meta = {
-    description = "MiSans GB 18030-2022 Level 3 rare-character font";
+    description = "GB 18030-2022 Level 3 rare-character Chinese font";
     homepage = "https://hyperos.mi.com/font/rare-word/";
     license = lib.licenses.unfree;
   };

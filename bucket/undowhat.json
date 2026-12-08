@@ -1,6 +1,6 @@
 {
     "version": "0.2.0",
-    "description": "Shows what Explorer just undid or redid.",
+    "description": "Show what File Explorer undid or redid",
     "homepage": "https://github.com/zetaloop/UndoWhat",
     "license": "Unlicense",
     "architecture": {

@@ -21,7 +21,7 @@ mkFont {
   ];
 
   meta = {
-    description = "Geometric sans-serif variable fonts with Montserrat Alternates";
+    description = "Geometric sans-serif variable fonts with alternates";
     homepage = "https://github.com/JulietaUla/Montserrat";
     license = lib.licenses.ofl;
   };

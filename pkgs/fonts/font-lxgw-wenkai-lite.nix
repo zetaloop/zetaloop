@@ -16,7 +16,7 @@ mkFont {
   };
 
   meta = {
-    description = "LXGW WenKai Lite Chinese handwriting font family";
+    description = "Reduced-charset variant of LXGW WenKai";
     homepage = "https://github.com/lxgw/LxgwWenKai-Lite";
     license = lib.licenses.ofl;
   };

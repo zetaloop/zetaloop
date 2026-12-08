@@ -4,7 +4,7 @@ cask "font-varela-round" do
 
   url "https://raw.githubusercontent.com/google/fonts/1866b1b967b78211927c48c9835099c33fb85b3b/ofl/varelaround/VarelaRound-Regular.ttf"
   name "Varela Round"
-  desc "Rounded sans-serif font for display and small sizes"
+  desc "Rounded sans-serif font"
   homepage "https://fonts.google.com/specimen/Varela+Round"
 
   livecheck do

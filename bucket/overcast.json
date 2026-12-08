@@ -1,6 +1,6 @@
 {
     "version": "0.2.0",
-    "description": "Proxy orchestration across Xray, sing-box, and Mihomo",
+    "description": "Proxy orchestrator for Xray, sing-box, and Mihomo",
     "homepage": "https://github.com/zetaloop/overcast",
     "license": "MIT",
     "architecture": {

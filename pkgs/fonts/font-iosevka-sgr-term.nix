@@ -16,7 +16,7 @@ mkFont {
   };
 
   meta = {
-    description = "Terminal monospace variant of Iosevka";
+    description = "Terminal-spacing monospaced variant of Iosevka";
     homepage = "https://typeof.net/Iosevka/";
     license = lib.licenses.ofl;
   };

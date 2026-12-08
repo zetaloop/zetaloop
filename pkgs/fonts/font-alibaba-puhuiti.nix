@@ -30,7 +30,7 @@ mkFont {
   };
 
   meta = {
-    description = "Alibaba PuHuiTi Chinese sans-serif font family";
+    description = "Chinese and Latin sans-serif font family";
     homepage = "https://www.alibabafonts.com/";
     license = lib.licenses.unfree;
   };

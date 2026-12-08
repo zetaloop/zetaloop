@@ -5,7 +5,7 @@ cask "font-lxgw-neoxihei" do
   url "https://github.com/lxgw/LxgwNeoXiHei/releases/download/v#{version}/LXGWNeoXiHei.ttf"
   name "LXGW Neo XiHei"
   name "霞鹜新晰黑"
-  desc "LXGW Neo XiHei Chinese sans-serif font"
+  desc "Chinese sans-serif font derived from IPAex Gothic"
   homepage "https://github.com/lxgw/LxgwNeoXiHei"
 
   livecheck do

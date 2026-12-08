@@ -4,7 +4,7 @@ cask "font-maple-mono-nf-cn" do
 
   url "https://github.com/subframe7536/maple-font/releases/download/v#{version}/MapleMono-NF-CN.zip"
   name "Maple Mono NF CN"
-  desc "Rounded monospace font with Nerd Font icons and Chinese glyphs"
+  desc "Rounded monospaced font with Nerd Fonts and CJK glyphs"
   homepage "https://font.subf.dev/"
 
   livecheck do

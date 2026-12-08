@@ -16,7 +16,7 @@ mkFont {
   };
 
   meta = {
-    description = "LXGW WenKai Chinese handwriting font family";
+    description = "Chinese handwriting font derived from Klee One";
     homepage = "https://github.com/lxgw/LxgwWenKai";
     license = lib.licenses.ofl;
   };

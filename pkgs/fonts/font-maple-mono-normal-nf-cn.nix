@@ -16,7 +16,7 @@ mkFont {
   };
 
   meta = {
-    description = "Conventional-glyph rounded monospace font with Nerd Font icons and Chinese glyphs";
+    description = "Rounded coding font with standard letterforms, Nerd Fonts, and CJK";
     homepage = "https://font.subf.dev/";
     license = lib.licenses.ofl;
   };

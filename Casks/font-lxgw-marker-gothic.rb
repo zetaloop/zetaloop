@@ -4,7 +4,7 @@ cask "font-lxgw-marker-gothic" do
 
   url "https://github.com/lxgw/LxgwMarkerGothic/releases/download/v#{version}/LxgwMarkerGothic-v#{version}.zip"
   name "LXGW Marker Gothic"
-  desc "LXGW Marker Gothic Chinese display font"
+  desc "Geometric sans-serif font for Traditional Chinese and Latin"
   homepage "https://github.com/lxgw/LxgwMarkerGothic"
 
   livecheck do

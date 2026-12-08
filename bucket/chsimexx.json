@@ -1,6 +1,6 @@
 {
     "version": "0.4.0",
-    "description": "Microsoft Pinyin enhancements for Windows 11",
+    "description": "Chinese input method enhancements",
     "homepage": "https://github.com/zetaloop/ChsIMExx",
     "license": "MIT",
     "architecture": {

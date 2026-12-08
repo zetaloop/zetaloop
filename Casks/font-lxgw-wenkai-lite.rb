@@ -5,7 +5,7 @@ cask "font-lxgw-wenkai-lite" do
   url "https://github.com/lxgw/LxgwWenKai-Lite/releases/download/v#{version}/lxgw-wenkai-lite-v#{version}.zip"
   name "LXGW WenKai Lite"
   name "霞鹜文楷轻便版"
-  desc "LXGW WenKai Lite Chinese handwriting font family"
+  desc "Reduced-charset variant of LXGW WenKai"
   homepage "https://github.com/lxgw/LxgwWenKai-Lite"
 
   livecheck do

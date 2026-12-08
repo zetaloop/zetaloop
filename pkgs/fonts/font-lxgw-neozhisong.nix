@@ -23,7 +23,7 @@ mkFont {
   '';
 
   meta = {
-    description = "LXGW Neo ZhiSong Chinese serif font with local metrics variant";
+    description = "Chinese serif font derived from IPAmj Mincho";
     homepage = "https://github.com/lxgw/LxgwNeoZhiSong";
     license = lib.licenses.ipa;
   };

@@ -16,7 +16,7 @@ mkFont {
   };
 
   meta = {
-    description = "Curly-braced monospace variant of Iosevka";
+    description = "Slender monospaced coding font";
     homepage = "https://typeof.net/Iosevka/";
     license = lib.licenses.ofl;
   };

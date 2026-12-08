@@ -16,7 +16,7 @@ mkFont {
   };
 
   meta = {
-    description = "Monospace programming variant of LXGW Bright";
+    description = "Monospaced programming variant of LXGW Bright";
     homepage = "https://github.com/lxgw/LxgwBright-Code";
     license = lib.licenses.ofl;
   };

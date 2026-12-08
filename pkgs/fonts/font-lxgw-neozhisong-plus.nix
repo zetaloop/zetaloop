@@ -23,7 +23,7 @@ mkFont {
   '';
 
   meta = {
-    description = "Extended LXGW Neo ZhiSong Chinese serif font with local metrics variant";
+    description = "Extended variant of LXGW Neo ZhiSong";
     homepage = "https://github.com/lxgw/LxgwNeoZhiSong";
     license = lib.licenses.ipa;
   };

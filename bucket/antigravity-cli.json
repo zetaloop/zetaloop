@@ -1,6 +1,6 @@
 {
     "version": "1.5.26",
-    "description": "The terminal-first surface to interact with Antigravity agents.",
+    "description": "Command-line interface for Antigravity agents",
     "homepage": "https://antigravity.google/product/antigravity-cli",
     "license": {
         "identifier": "Proprietary",

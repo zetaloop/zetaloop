@@ -4,7 +4,7 @@ cask "flare-floss" do
 
   url "https://github.com/mandiant/flare-floss/releases/download/v#{version}/floss-v#{version}-macos.zip"
   name "FLOSS"
-  desc "Automatically extract obfuscated strings from malware"
+  desc "Extract obfuscated strings from malware"
   homepage "https://github.com/mandiant/flare-floss"
 
   livecheck do

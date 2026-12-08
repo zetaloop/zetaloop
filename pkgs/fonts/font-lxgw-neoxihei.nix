@@ -16,7 +16,7 @@ mkFont {
   };
 
   meta = {
-    description = "LXGW Neo XiHei Chinese sans-serif font";
+    description = "Chinese sans-serif font derived from IPAex Gothic";
     homepage = "https://github.com/lxgw/LxgwNeoXiHei";
     license = lib.licenses.ipa;
   };

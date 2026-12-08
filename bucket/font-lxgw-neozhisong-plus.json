@@ -1,6 +1,6 @@
 {
     "version": "1.071",
-    "description": "Extended LXGW Neo ZhiSong Chinese serif font with local metrics variant",
+    "description": "Extended variant of LXGW Neo ZhiSong",
     "homepage": "https://github.com/lxgw/LxgwNeoZhiSong",
     "license": "IPA",
     "depends": "main/uv",

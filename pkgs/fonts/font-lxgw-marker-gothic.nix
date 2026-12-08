@@ -20,7 +20,7 @@ mkFont {
   ];
 
   meta = {
-    description = "LXGW Marker Gothic Chinese display font";
+    description = "Geometric sans-serif font for Traditional Chinese and Latin";
     homepage = "https://github.com/lxgw/LxgwMarkerGothic";
     license = lib.licenses.ofl;
   };

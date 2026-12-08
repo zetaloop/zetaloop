@@ -4,7 +4,7 @@ cask "font-misans-tc" do
 
   url "https://hyperos.mi.com/font-download/MiSans_TC.zip"
   name "MiSans TC"
-  desc "MiSans Traditional Chinese variable font"
+  desc "Traditional Chinese sans-serif variable font"
   homepage "https://hyperos.mi.com/font/"
 
   livecheck do

@@ -1,6 +1,6 @@
 {
     "version": "0.2.1",
-    "description": "Forcing DECSET 2031 support into Windows Terminal.",
+    "description": "Color scheme notifications for Windows Terminal",
     "homepage": "https://github.com/zetaloop/wt2031support",
     "license": "Unlicense",
     "architecture": {

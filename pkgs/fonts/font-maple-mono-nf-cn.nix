@@ -16,7 +16,7 @@ mkFont {
   };
 
   meta = {
-    description = "Rounded monospace font with Nerd Font icons and Chinese glyphs";
+    description = "Rounded monospaced font with Nerd Fonts and CJK glyphs";
     homepage = "https://font.subf.dev/";
     license = lib.licenses.ofl;
   };

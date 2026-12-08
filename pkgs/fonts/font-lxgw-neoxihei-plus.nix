@@ -16,7 +16,7 @@ mkFont {
   };
 
   meta = {
-    description = "Extended LXGW Neo XiHei Chinese sans-serif font";
+    description = "Extended variant of LXGW Neo XiHei";
     homepage = "https://github.com/lxgw/LxgwNeoXiHei";
     license = lib.licenses.ipa;
   };

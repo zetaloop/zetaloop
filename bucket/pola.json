@@ -1,6 +1,6 @@
 {
     "version": "0.1.0",
-    "description": "Windows light and dark appearance automation",
+    "description": "Light and dark appearance automation",
     "homepage": "https://github.com/zetaloop/pola",
     "license": "MIT",
     "architecture": {

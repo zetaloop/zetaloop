@@ -45,7 +45,6 @@
                 ilspy = pkgs.callPackage ./pkgs/ilspy.nix { };
                 ilspycmd = pkgs.callPackage ./pkgs/ilspycmd.nix { };
                 overcast = pkgs.callPackage ./pkgs/overcast.nix { };
-                xray-knife = pkgs.callPackage ./pkgs/xray-knife.nix { };
               };
             in
             nixpkgs.lib.filterAttrs (

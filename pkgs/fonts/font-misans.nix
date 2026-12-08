@@ -24,7 +24,7 @@ mkFont {
   };
 
   meta = {
-    description = "MiSans variable font";
+    description = "Simplified Chinese sans-serif variable font";
     homepage = "https://hyperos.mi.com/font/";
     license = lib.licenses.unfree;
   };

@@ -4,7 +4,7 @@ cask "font-lxgw-bright-code" do
 
   url "https://github.com/lxgw/LxgwBright-Code/releases/download/#{version}/LxgwBrightCode.7z"
   name "LXGW Bright Code"
-  desc "Monospace programming variant of LXGW Bright"
+  desc "Monospaced programming variant of LXGW Bright"
   homepage "https://github.com/lxgw/LxgwBright-Code"
 
   livecheck do

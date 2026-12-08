@@ -4,7 +4,7 @@ cask "font-monaspace" do
 
   url "https://github.com/githubnext/monaspace/releases/download/v#{version}/monaspace-variable-v#{version}.zip"
   name "Monaspace"
-  desc "Expressive variable type superfamily for code"
+  desc "Monospaced variable font family for code"
   homepage "https://monaspace.githubnext.com/"
 
   livecheck do

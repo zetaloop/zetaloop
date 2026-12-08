@@ -1,6 +1,6 @@
 {
     "version": "1.12.2",
-    "description": "Update binaries installed by go install",
+    "description": "Manage and update binaries installed by go install",
     "homepage": "https://github.com/nao1215/gup",
     "license": "Apache-2.0",
     "architecture": {

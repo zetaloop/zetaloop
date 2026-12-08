@@ -5,7 +5,7 @@ cask "font-lxgw-neozhisong-plus" do
   url "https://github.com/lxgw/LxgwNeoZhiSong/releases/download/v#{version}/LXGWNeoZhiSongPlus.ttf"
   name "LXGW Neo ZhiSong Plus"
   name "霞鹜新致宋 Plus"
-  desc "Extended LXGW Neo ZhiSong Chinese serif font with local metrics variant"
+  desc "Extended variant of LXGW Neo ZhiSong"
   homepage "https://github.com/lxgw/LxgwNeoZhiSong"
 
   livecheck do

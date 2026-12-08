@@ -1,21 +1,11 @@
 {
     "version": "2.38.0",
-    "description": "Agent orchestration platform developed by Google.",
+    "description": "Agent orchestration platform developed by Google",
     "homepage": "https://antigravity.google/product/antigravity-2",
     "license": {
         "identifier": "Proprietary",
         "url": "https://antigravity.google/terms"
     },
-    "notes": [
-        "Antigravity 2.0 has fully transitioned into an agent orchestration platform.",
-        "The editor component has been decoupled and is now maintained separately as Antigravity IDE.",
-        "For more details, see: https://antigravity.google/blog/introducing-google-antigravity-2-0",
-        "",
-        "Antigravity IDE is available as a separate package: 'extras/antigravity-ide'.",
-        "If you have previously installed Antigravity IDE (v1.x), your data (v1.x) is located in:",
-        "\"$persist_dir\"",
-        "You may need to move the persisted data manually after installing Antigravity IDE v2.x."
-    ],
     "suggest": {
         "Antigravity IDE": "extras/antigravity-ide"
     },

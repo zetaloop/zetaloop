@@ -16,7 +16,7 @@ mkFont {
   };
 
   meta = {
-    description = "Conventional-glyph rounded monospace font with ligatures";
+    description = "Rounded coding font with standard letterforms and ligatures";
     homepage = "https://font.subf.dev/";
     license = lib.licenses.ofl;
   };

@@ -1,6 +1,6 @@
 {
     "version": "3.2.0",
-    "description": "Automatically extract obfuscated strings from malware",
+    "description": "Extract obfuscated strings from malware",
     "homepage": "https://github.com/mandiant/flare-floss",
     "license": "Apache-2.0",
     "architecture": {

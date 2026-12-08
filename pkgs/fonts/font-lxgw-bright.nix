@@ -16,7 +16,7 @@ mkFont {
   };
 
   meta = {
-    description = "LXGW Bright CJK sans-serif font family";
+    description = "Merged typeface of Ysabeau and LXGW WenKai";
     homepage = "https://github.com/lxgw/LxgwBright";
     license = lib.licenses.ofl;
   };

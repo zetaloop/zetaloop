@@ -63,7 +63,7 @@ stdenvNoCC.mkDerivation {
   };
 
   meta = {
-    description = "Proxy orchestration across Xray, sing-box, and Mihomo";
+    description = "Proxy orchestrator for Xray, sing-box, and Mihomo";
     homepage = "https://github.com/zetaloop/overcast";
     license = lib.licenses.mit;
     mainProgram = "overcast";

@@ -4,7 +4,7 @@ cask "font-montserrat" do
 
   url "https://github.com/JulietaUla/Montserrat/archive/refs/tags/v#{version}.tar.gz"
   name "Montserrat"
-  desc "Geometric sans-serif variable fonts with Montserrat Alternates"
+  desc "Geometric sans-serif variable fonts with alternates"
   homepage "https://github.com/JulietaUla/Montserrat"
 
   livecheck do

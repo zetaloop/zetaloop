@@ -25,7 +25,7 @@ mkFont {
   };
 
   meta = {
-    description = "HarmonyOS Sans font families";
+    description = "Multi-script sans-serif font families";
     homepage = "https://developer.huawei.com/consumer/cn/design/resource/";
     license = lib.licenses.unfree;
   };

@@ -68,7 +68,7 @@ stdenvNoCC.mkDerivation {
   };
 
   meta = {
-    description = "Live gateway status on a small SSD130x OLED display";
+    description = "SSD130x gateway status display";
     homepage = "https://github.com/zetaloop/Buoy";
     license = lib.licenses.mit;
     mainProgram = "buoy";

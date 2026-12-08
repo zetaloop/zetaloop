@@ -5,7 +5,7 @@ cask "font-alibaba-puhuiti" do
   url "https://fonts.alibabadesign.com/AlibabaPuHuiTi-3.zip",
       referer: "https://www.alibabafonts.com/"
   name "Alibaba PuHuiTi 3"
-  desc "Alibaba PuHuiTi Chinese sans-serif family"
+  desc "Chinese and Latin sans-serif font family"
   homepage "https://www.alibabafonts.com/"
 
   livecheck do

@@ -1,6 +1,6 @@
 {
     "version": "1.071",
-    "description": "LXGW Neo ZhiSong Chinese serif font with local metrics variant",
+    "description": "Chinese serif font derived from IPAmj Mincho",
     "homepage": "https://github.com/lxgw/LxgwNeoZhiSong",
     "license": "IPA",
     "depends": "main/uv",

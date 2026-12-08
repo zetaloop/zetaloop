@@ -4,7 +4,7 @@ cask "scimxx" do
 
   url "https://github.com/zetaloop/SCIMxx/releases/download/v#{version}/scimxx-v#{version}-macos-arm64e.tar.gz"
   name "SCIMxx"
-  desc "Apple Pinyin enhancements for macOS 26"
+  desc "Chinese input method enhancements"
   homepage "https://github.com/zetaloop/SCIMxx"
 
   livecheck do

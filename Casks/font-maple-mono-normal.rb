@@ -4,7 +4,7 @@ cask "font-maple-mono-normal" do
 
   url "https://github.com/subframe7536/maple-font/releases/download/v#{version}/MapleMonoNormal-Variable.zip"
   name "Maple Mono Normal"
-  desc "Conventional-glyph rounded monospace font with ligatures"
+  desc "Rounded coding font with standard letterforms and ligatures"
   homepage "https://font.subf.dev/"
 
   livecheck do

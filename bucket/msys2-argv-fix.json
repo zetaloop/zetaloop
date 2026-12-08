@@ -1,6 +1,6 @@
 {
     "version": "0.1.3",
-    "description": "Repairs command-line arguments crossing between native Windows and MSYS2 programs",
+    "description": "Fix command-line arguments passed to MSYS2",
     "homepage": "https://github.com/zetaloop/msys2-argv-fix",
     "license": "MIT",
     "architecture": {

@@ -4,7 +4,7 @@ cask "font-varela" do
 
   url "https://raw.githubusercontent.com/google/fonts/90abd17b4f97671435798b6147b698aa9087612f/ofl/varela/Varela-Regular.ttf"
   name "Varela"
-  desc "Sans-serif font for display and small sizes"
+  desc "Sans-serif font for headings and small text"
   homepage "https://fonts.google.com/specimen/Varela"
 
   livecheck do
