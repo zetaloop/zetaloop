@@ -1,0 +1,42 @@
+{
+    "version": "2.0.15",
+    "description": "Grok Build terminal coding agent",
+    "homepage": "https://grok.com/product/build",
+    "license": {
+        "identifier": "Proprietary",
+        "url": "https://x.ai/legal/terms-of-service"
+    },
+    "architecture": {
+        "64bit": {
+            "url": "https://x.ai/cli/unified/agent-host-2.0.15-windows-x86_64.exe#/agent-host.exe",
+            "hash": "7e3a8ac96523761f5ff05165f5dd274b6840a21a1822f165cd8725e20842ab91"
+        },
+        "arm64": {
+            "url": "https://x.ai/cli/unified/agent-host-2.0.15-windows-aarch64.exe#/agent-host.exe",
+            "hash": "5b889b3c9288ec75297e475315d1785cf20683494786b86b7ef45752dfa6c983"
+        }
+    },
+    "bin": [
+        [
+            "agent-host.exe",
+            "grok"
+        ]
+    ],
+    "checkver": {
+        "url": "https://x.ai/cli/unified/latest-windows",
+        "regex": "([\\d.]+)"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://x.ai/cli/unified/agent-host-$version-windows-x86_64.exe#/agent-host.exe"
+            },
+            "arm64": {
+                "url": "https://x.ai/cli/unified/agent-host-$version-windows-aarch64.exe#/agent-host.exe"
+            }
+        },
+        "hash": {
+            "url": "$url.sha256"
+        }
+    }
+}
