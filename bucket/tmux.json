@@ -1,5 +1,5 @@
 {
-    "version": "3.8-1",
+    "version": "3.8.a-1",
     "description": "Terminal multiplexer for Git for Windows",
     "homepage": "https://github.com/tmux/tmux",
     "license": "ISC",
@@ -9,8 +9,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://mirror.msys2.org/msys/x86_64/tmux-3.8-1-x86_64.pkg.tar.zst",
-            "hash": "8ccd83d29f0f29aa5ed283f00c4770e55731a0f36e488ed05d7a5226034c2560"
+            "url": "https://mirror.msys2.org/msys/x86_64/tmux-3.8.a-1-x86_64.pkg.tar.zst",
+            "hash": "d9f56ba4d385c2e160654ee7546fceb2fc47c0a67ec8b7587cebdad0cdd174d1"
         }
     },
     "pre_install": [
