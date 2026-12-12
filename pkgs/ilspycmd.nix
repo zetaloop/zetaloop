@@ -11,7 +11,7 @@
 }:
 
 let
-  version = "11.2.0.10050";
+  version = "11.3.0.10298";
 in
 stdenvNoCC.mkDerivation {
   pname = "ilspycmd";
@@ -19,7 +19,7 @@ stdenvNoCC.mkDerivation {
   src = fetchurl {
     name = "ilspycmd-${version}.zip";
     url = "https://api.nuget.org/v3-flatcontainer/ilspycmd.any/${version}/ilspycmd.any.${version}.nupkg";
-    hash = "sha256-1AFfHGOqIhHBxpIyHswo88JBrlhtRB9QxaxQODrQA4g=";
+    hash = "sha256-XEyljhzie89/wbO3Ov35fkCnEyZH5Z9dhXfE0GBWY8Q=";
   };
 
   nativeBuildInputs = [ unzip ];
