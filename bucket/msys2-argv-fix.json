@@ -26,14 +26,11 @@
             "Set-EnvVar 'LD_PRELOAD' ($entries -join ':') -Global:$global"
         ]
     },
-    "checkver": {
-        "github": "https://github.com/zetaloop/msys2-argv-fix",
-        "regex": "msys2-argv-fix-v([\\d.]+)"
-    },
+    "checkver": "github",
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/zetaloop/msys2-argv-fix/releases/download/msys2-argv-fix-v$version/msys2-argv-fix.dll"
+                "url": "https://github.com/zetaloop/msys2-argv-fix/releases/download/v$version/msys2-argv-fix.dll"
             }
         }
     }
