@@ -1,8 +1,8 @@
 class Ilspycmd < Formula
   desc "Command-line .NET assembly decompiler"
   homepage "https://github.com/icsharpcode/ILSpy"
-  url "https://api.nuget.org/v3-flatcontainer/ilspycmd.any/11.2.0.10050/ilspycmd.any.11.2.0.10050.nupkg"
-  sha256 "d4015f1c63aa2211c1c692321ecc28f3c241ae586d441f50c5ac50383ad00388"
+  url "https://api.nuget.org/v3-flatcontainer/ilspycmd.any/11.3.0.10298/ilspycmd.any.11.3.0.10298.nupkg"
+  sha256 "5c4ca58e1ce27bcf7fc1b3b73afdf97e40a7132647e59f5d8577c4d0605663c4"
   license "MIT"
 
   livecheck do
