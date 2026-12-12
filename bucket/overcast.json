@@ -1,16 +1,16 @@
 {
-    "version": "0.2.0",
+    "version": "0.3.0",
     "description": "Proxy orchestrator for Xray, sing-box, and Mihomo",
     "homepage": "https://github.com/zetaloop/overcast",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/zetaloop/overcast/releases/download/v0.2.0/overcast-x86_64-pc-windows-msvc.exe#/overcast.exe",
-            "hash": "c5f65a5e0b574c8106aafd28a1a39de02210f1360036e135ec6a63912894ac66"
+            "url": "https://github.com/zetaloop/overcast/releases/download/v0.3.0/overcast-x86_64-pc-windows-msvc.exe#/overcast.exe",
+            "hash": "e0e00139fa861fcbb6594c46c98e568ba0514320b5076f810175cd8e280592ba"
         },
         "arm64": {
-            "url": "https://github.com/zetaloop/overcast/releases/download/v0.2.0/overcast-aarch64-pc-windows-msvc.exe#/overcast.exe",
-            "hash": "c965c0697a64861658e5c00e039362ed968fa0abd1f844100d6e3068397afce1"
+            "url": "https://github.com/zetaloop/overcast/releases/download/v0.3.0/overcast-aarch64-pc-windows-msvc.exe#/overcast.exe",
+            "hash": "d660f9a56587096bd2da4e0bcde9b773b15c29743e701cca2f0b8f55e28f588b"
         }
     },
     "bin": "overcast.exe",
