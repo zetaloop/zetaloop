@@ -5,14 +5,14 @@
 }:
 
 let
-  version = "1.013";
+  version = "1.015";
 in
 mkFont {
   pname = "font-lxgw-marker-gothic";
   inherit version;
   src = fetchurl {
     url = "https://github.com/lxgw/LxgwMarkerGothic/releases/download/v${version}/LxgwMarkerGothic-v${version}.zip";
-    hash = "sha256-MxuY2yKhdNBumn1VR0QyLsGHnvPcHbo3JCs610x9HQ8=";
+    hash = "sha256-q2chWQpl5ZMILPhkGSb5NRGsr9mp9G1YWdoEbOT6MtA=";
   };
 
   fontDirectories = [
