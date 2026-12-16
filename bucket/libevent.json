@@ -1,13 +1,13 @@
 {
-    "version": "2.1.13-3",
+    "version": "2.1.13-4",
     "description": "Event notification library for Git for Windows",
     "homepage": "https://libevent.org/",
     "license": "BSD-3-Clause",
     "depends": "main/git",
     "architecture": {
         "64bit": {
-            "url": "https://mirror.msys2.org/msys/x86_64/libevent-2.1.13-3-x86_64.pkg.tar.zst",
-            "hash": "e8036598736073257324660b5a960f23b4b677204525a43237e4792f6315c984"
+            "url": "https://mirror.msys2.org/msys/x86_64/libevent-2.1.13-4-x86_64.pkg.tar.zst",
+            "hash": "aea8d0bc8b7f903e7754256549515d45cd004eedc039b76c1e3df6f0bdc2a126"
         }
     },
     "pre_install": "if ([Runtime.InteropServices.RuntimeInformation]::OSArchitecture -eq 'Arm64') { abort \"MSYS2 does not publish an ARM64 libevent package.\" }",
