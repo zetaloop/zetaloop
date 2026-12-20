@@ -1,11 +1,11 @@
 {
-    "version": "1.015",
+    "version": "1.016",
     "description": "Geometric sans-serif font for Traditional Chinese and Latin",
     "homepage": "https://github.com/lxgw/LxgwMarkerGothic",
     "license": "OFL-1.1",
-    "url": "https://github.com/lxgw/LxgwMarkerGothic/releases/download/v1.015/LxgwMarkerGothic-v1.015.zip",
-    "hash": "ab6721590a65e593082cf8641926f93511acafd9a9f46d5859da046ce4fa32d0",
-    "extract_dir": "LxgwMarkerGothic-v1.015/fonts/ttf",
+    "url": "https://github.com/lxgw/LxgwMarkerGothic/releases/download/v1.016/LxgwMarkerGothic-v1.016.zip",
+    "hash": "662fceccc19587e66d659e866a8dfa596b33fb2ca945dc773fe2429254b259f9",
+    "extract_dir": "LxgwMarkerGothic-v1.016/fonts/ttf",
     "installer": {
         "script": [
             "Copy-Item (Join-Path (Find-BucketDirectory $bucket -Root) \"scripts\\install-fonts.ps1\") $dir -ErrorAction Stop",
