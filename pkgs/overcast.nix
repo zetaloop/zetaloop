@@ -15,7 +15,7 @@ let
         system: hash:
         fetchurl {
           inherit version;
-          url = "https://github.com/zetaloop/overcast/releases/download/v${version}/overcast-${lib.removeSuffix "-linux" system}-unknown-linux-musl";
+          url = "https://github.com/zetaloop/Overcast/releases/download/v${version}/overcast-${lib.removeSuffix "-linux" system}-unknown-linux-musl";
           inherit hash;
         }
       )
@@ -64,7 +64,7 @@ stdenvNoCC.mkDerivation {
 
   meta = {
     description = "Proxy orchestrator for Xray, sing-box, and Mihomo";
-    homepage = "https://github.com/zetaloop/overcast";
+    homepage = "https://github.com/zetaloop/Overcast";
     license = lib.licenses.mit;
     mainProgram = "overcast";
     platforms = builtins.attrNames sources;

@@ -5,10 +5,10 @@ cask "overcast" do
   sha256 arm:   "3fd8b8e75cb86988d5fff6f02594dc24847f542ccb3ee622e208894fa14131d1",
          intel: "92e4d6301a718acb1a99079ea657da5be016f8ec81c2df48289fc5926b0e38b0"
 
-  url "https://github.com/zetaloop/overcast/releases/download/v#{version}/overcast-#{arch}-apple-darwin"
+  url "https://github.com/zetaloop/Overcast/releases/download/v#{version}/overcast-#{arch}-apple-darwin"
   name "Overcast"
   desc "Proxy orchestrator for Xray, sing-box, and Mihomo"
-  homepage "https://github.com/zetaloop/overcast"
+  homepage "https://github.com/zetaloop/Overcast"
 
   livecheck do
     url :url
