@@ -23,4 +23,5 @@ in
   python3_latest = latest "python3[0-9]+";
   jdk_latest = latest "jdk[0-9]+";
   ruby_latest = latest "ruby_[0-9]+_[0-9]+";
+  dotnet-sdk_latest = latest "dotnet-sdk_[0-9]+";
 }
