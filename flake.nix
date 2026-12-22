@@ -46,6 +46,7 @@
                 // {
                   buoy = pkgs.callPackage ./pkgs/buoy.nix { };
                   cpp2il = pkgs.callPackage ./pkgs/cpp2il.nix { };
+                  detect-it-easy = pkgs.callPackage ./pkgs/detect-it-easy.nix { };
                   font-all = pkgs.symlinkJoin {
                     name = "font-all";
                     paths = builtins.attrValues fonts;
