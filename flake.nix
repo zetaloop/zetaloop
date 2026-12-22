@@ -55,6 +55,7 @@
                   ilspy = pkgs.callPackage ./pkgs/ilspy.nix { };
                   ilspycmd = pkgs.callPackage ./pkgs/ilspycmd.nix { };
                   overcast = pkgs.callPackage ./pkgs/overcast.nix { };
+                  pnpm = pkgs.callPackage ./pkgs/pnpm.nix { };
                 };
             in
             nixpkgs.lib.filterAttrs (
