@@ -1,9 +1,9 @@
 cask "overcast" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "0.3.0"
-  sha256 arm:   "3fd8b8e75cb86988d5fff6f02594dc24847f542ccb3ee622e208894fa14131d1",
-         intel: "92e4d6301a718acb1a99079ea657da5be016f8ec81c2df48289fc5926b0e38b0"
+  version "0.3.1"
+  sha256 arm:   "8215eacc5287b4978f1e0bce34a1db6accac63f053fab486348dfceba65b63f3",
+         intel: "e5588eb436acf71d23047d2b62a1fa440a2f9eb9fef8c24b83da206d24abca91"
 
   url "https://github.com/zetaloop/Overcast/releases/download/v#{version}/overcast-#{arch}-apple-darwin"
   name "Overcast"
