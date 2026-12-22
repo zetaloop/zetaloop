@@ -85,6 +85,7 @@ nix registry add zetaloop github:zetaloop/zetaloop</code></pre></summary>
 - `gup` <kbd>scoop</kbd> [nao1215/gup](https://github.com/nao1215/gup)
 - `ilspy`/`ilspycmd` <kbd>scoop</kbd> <kbd>brew</kbd> <kbd>nix</kbd> [icsharpcode/ILSpy](https://github.com/icsharpcode/ILSpy)
 - `cpp2il` <kbd>scoop</kbd> <kbd>brew</kbd> <kbd>nix</kbd> [SamboyCoding/Cpp2IL](https://github.com/SamboyCoding/Cpp2IL)
+- `avdroot`/`dae`/`ddc`/`dj`/`jcdc`/`jd`/`pycdc`/`udf` <kbd>nix</kbd> [ejfkdev](https://github.com/ejfkdev/release-automation)
 - `capa` <kbd>scoop</kbd> <kbd>brew</kbd> [mandiant/capa](https://github.com/mandiant/capa)
 - `flare-floss` <kbd>scoop</kbd> <kbd>brew</kbd> [mandiant/flare-floss](https://github.com/mandiant/flare-floss)
 - `detect-it-easy` <kbd>scoop</kbd> <kbd>brew</kbd> [horsicq/Detect-It-Easy](https://github.com/horsicq/Detect-It-Easy)

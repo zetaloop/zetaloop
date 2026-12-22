@@ -2,9 +2,13 @@
   description = "Zetaloop packages";
 
   inputs.nixpkgs.url = "github:NixOS/nixpkgs/nixpkgs-unstable";
+  inputs.ejfkdev = {
+    url = "github:ejfkdev/release-automation";
+    flake = false;
+  };
 
   outputs =
-    { nixpkgs, ... }:
+    { nixpkgs, ejfkdev, ... }:
     {
       nixosModules.overcast = import ./modules/overcast.nix;
       overlays.latest = import ./overlays/latest.nix;
@@ -35,18 +39,22 @@
                       filename: type: type == "regular" && nixpkgs.lib.hasSuffix ".nix" filename
                     ) (builtins.readDir ./pkgs/fonts)
                   );
-              packages = fonts // {
-                buoy = pkgs.callPackage ./pkgs/buoy.nix { };
-                cpp2il = pkgs.callPackage ./pkgs/cpp2il.nix { };
-                font-all = pkgs.symlinkJoin {
-                  name = "font-all";
-                  paths = builtins.attrValues fonts;
+              tools = pkgs.callPackages ./pkgs/ejfkdev.nix { inherit ejfkdev; };
+              packages =
+                fonts
+                // tools
+                // {
+                  buoy = pkgs.callPackage ./pkgs/buoy.nix { };
+                  cpp2il = pkgs.callPackage ./pkgs/cpp2il.nix { };
+                  font-all = pkgs.symlinkJoin {
+                    name = "font-all";
+                    paths = builtins.attrValues fonts;
+                  };
+                  freedomharbor = pkgs.callPackage ./pkgs/freedomharbor.nix { };
+                  ilspy = pkgs.callPackage ./pkgs/ilspy.nix { };
+                  ilspycmd = pkgs.callPackage ./pkgs/ilspycmd.nix { };
+                  overcast = pkgs.callPackage ./pkgs/overcast.nix { };
                 };
-                freedomharbor = pkgs.callPackage ./pkgs/freedomharbor.nix { };
-                ilspy = pkgs.callPackage ./pkgs/ilspy.nix { };
-                ilspycmd = pkgs.callPackage ./pkgs/ilspycmd.nix { };
-                overcast = pkgs.callPackage ./pkgs/overcast.nix { };
-              };
             in
             nixpkgs.lib.filterAttrs (
               _: package: nixpkgs.lib.meta.availableOn pkgs.stdenv.hostPlatform package
