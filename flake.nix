@@ -45,6 +45,7 @@
                 // tools
                 // {
                   buoy = pkgs.callPackage ./pkgs/buoy.nix { };
+                  codex = pkgs.callPackage ./pkgs/codex.nix { };
                   cpp2il = pkgs.callPackage ./pkgs/cpp2il.nix { };
                   detect-it-easy = pkgs.callPackage ./pkgs/detect-it-easy.nix { };
                   font-all = pkgs.symlinkJoin {

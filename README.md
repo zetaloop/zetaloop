@@ -91,6 +91,7 @@ nix registry add zetaloop github:zetaloop/zetaloop</code></pre></summary>
 - `flare-floss` <kbd>scoop</kbd> <kbd>brew</kbd> [mandiant/flare-floss](https://github.com/mandiant/flare-floss)
 - `detect-it-easy` <kbd>scoop</kbd> <kbd>brew</kbd> <kbd>nix</kbd> [horsicq/Detect-It-Easy](https://github.com/horsicq/Detect-It-Easy)
 - `pixpin` <kbd>scoop</kbd> (Freeware)
+- `codex` <kbd>nix</kbd> [openai/codex](https://github.com/openai/codex)
 - `antigravity`/`antigravity-cli` <kbd>scoop</kbd> use zsh by default
 - `grok-build` <kbd>scoop</kbd> the new grok cli
 - `notepadplusplus` <kbd>scoop</kbd> with windows 11 context menu
