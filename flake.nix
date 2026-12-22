@@ -7,6 +7,7 @@
     { nixpkgs, ... }:
     {
       nixosModules.overcast = import ./modules/overcast.nix;
+      overlays.latest = import ./overlays/latest.nix;
       packages =
         nixpkgs.lib.genAttrs
           [
