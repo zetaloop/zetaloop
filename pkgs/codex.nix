@@ -11,7 +11,7 @@
 }:
 
 let
-  version = "0.179.0";
+  version = "0.180.0";
   sources =
     lib.mapAttrs
       (
@@ -23,8 +23,8 @@ let
         }
       )
       {
-        x86_64-linux = "sha256-QVvdEVKZm21Uw2mG+48Lb88O1t/R/eq28xNyc88es88=";
-        aarch64-linux = "sha256-LgMSSnO9BeMy/KHYK+zNzcBYkOw2KfupGapARL7H0Xk=";
+        x86_64-linux = "sha256-LLi8w5KrfVoY52e71zUPvYjUma2iXWunuq8z3BC3DLI=";
+        aarch64-linux = "sha256-u5b7aYlOAEcjPLEWojHLFASMSCRd06eMxBM5JeXFgNg=";
       };
 in
 stdenvNoCC.mkDerivation {
