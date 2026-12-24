@@ -84,6 +84,7 @@ nix registry add zetaloop github:zetaloop/zetaloop</code></pre></summary>
 - `tmux` <kbd>scoop</kbd> powered by scoop `git`
 - `gup` <kbd>scoop</kbd> [nao1215/gup](https://github.com/nao1215/gup)
 - `pnpm` <kbd>nix</kbd> [pnpm/pnpm](https://github.com/pnpm/pnpm)
+- `nix-pypi` <kbd>nix</kbd> [PyPI wheel inputs for flakes](pkgs/nix-pypi)
 - `ilspy`/`ilspycmd` <kbd>scoop</kbd> <kbd>brew</kbd> <kbd>nix</kbd> [icsharpcode/ILSpy](https://github.com/icsharpcode/ILSpy)
 - `cpp2il` <kbd>scoop</kbd> <kbd>brew</kbd> <kbd>nix</kbd> [SamboyCoding/Cpp2IL](https://github.com/SamboyCoding/Cpp2IL)
 - `avdroot`/`dae`/`ddc`/`dj`/`jcdc`/`jd`/`pycdc`/`udf` <kbd>nix</kbd> [ejfkdev](https://github.com/ejfkdev/release-automation)

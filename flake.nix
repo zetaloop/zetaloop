@@ -10,6 +10,8 @@
   outputs =
     { nixpkgs, ejfkdev, ... }:
     {
+      lib.pypi = import ./pkgs/nix-pypi/wheels.nix nixpkgs.lib;
+      nixosModules.pypi = import ./modules/pypi.nix;
       nixosModules.overcast = import ./modules/overcast.nix;
       overlays.latest = import ./overlays/latest.nix;
       packages =
@@ -55,6 +57,7 @@
                   freedomharbor = pkgs.callPackage ./pkgs/freedomharbor.nix { };
                   ilspy = pkgs.callPackage ./pkgs/ilspy.nix { };
                   ilspycmd = pkgs.callPackage ./pkgs/ilspycmd.nix { };
+                  nix-pypi = pkgs.callPackage ./pkgs/nix-pypi { };
                   overcast = pkgs.callPackage ./pkgs/overcast.nix { };
                   pnpm = pkgs.callPackage ./pkgs/pnpm.nix { };
                 };
