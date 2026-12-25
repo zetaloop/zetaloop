@@ -10,7 +10,7 @@
 }:
 
 let
-  version = "12.30.1";
+  version = "12.31.0";
   sources =
     lib.mapAttrs
       (
@@ -24,11 +24,11 @@ let
       {
         x86_64-linux = {
           arch = "x64";
-          hash = "sha256-SbtSb7wnNTi+czdG0ESsAW8gsSx0v1fdNfUpbEM8osI=";
+          hash = "sha256-2USwHl/XYv7zK3Do/8+/Uv9Z08TWjzwLASKk0kygfGo=";
         };
         aarch64-linux = {
           arch = "arm64";
-          hash = "sha256-Z4oeF7PH4sRyIrawxk5GG6yapaOSwJP+hoQlkanEgyI=";
+          hash = "sha256-W8K1S0hAUnqUkERZU8c8FWEwQvkKF6BGqoDQHqdncyc=";
         };
       };
 in
