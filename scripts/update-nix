@@ -15,16 +15,13 @@ packages=$(nix build --no-link --print-out-paths --impure --expr '
   pkgs.writeText "update-scripts.json" (builtins.toJSON scripts)
 ')
 
-message=$(mktemp)
-trap 'rm -f "$message"' EXIT
-
 while IFS= read -r package; do
   IFS=$'\t' read -r attr name pname version < <(jq -r '[.attr, .name, .pname, .version] | @tsv' <<< "$package")
   mapfile -t command < <(jq -r '.command[]' <<< "$package")
   UPDATE_NIX_NAME="$name" UPDATE_NIX_PNAME="$pname" UPDATE_NIX_OLD_VERSION="$version" UPDATE_NIX_ATTR_PATH="$attr" "${command[@]}"
   git diff --quiet -- pkgs && continue
   new_version=$(nix eval --raw ".#$attr.version")
-  nix-update "$attr" --flake --version="$new_version" --no-src --format --write-commit-message "$message"
+  nix-update "$attr" --flake --version="$new_version" --no-src --format
   git add pkgs
-  git commit --file "$message"
+  git commit -m "$attr: $version -> $new_version"
 done < <(jq -c '.[]' "$packages")
