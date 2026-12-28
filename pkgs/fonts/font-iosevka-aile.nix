@@ -5,14 +5,14 @@
 }:
 
 let
-  version = "34.9.2";
+  version = "34.10.0";
 in
 mkFont {
   pname = "font-iosevka-aile";
   inherit version;
   src = fetchurl {
     url = "https://github.com/be5invis/Iosevka/releases/download/v${version}/SuperTTC-IosevkaAile-${version}.zip";
-    hash = "sha256-9neuzh+E8Fn35IlnroQuRJzwL0YRGI5DOU0bIeYju6w=";
+    hash = "sha256-Bk5oV1Vv+DhDt0a41GwCASCi9wdKg4qUP3qWAEb4G+M=";
   };
 
   meta = {
