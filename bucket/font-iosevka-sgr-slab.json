@@ -1,10 +1,10 @@
 {
-    "version": "34.9.2",
+    "version": "34.10.0",
     "description": "Slab-serif monospaced variant of Iosevka",
     "homepage": "https://typeof.net/Iosevka/",
     "license": "OFL-1.1",
-    "url": "https://github.com/be5invis/Iosevka/releases/download/v34.9.2/SuperTTC-SGr-IosevkaSlab-34.9.2.zip",
-    "hash": "e0db21257ba6a5de0dc89e3954a608d61424f4a6adb3b9b8e33fe3c922d81ae4",
+    "url": "https://github.com/be5invis/Iosevka/releases/download/v34.10.0/SuperTTC-SGr-IosevkaSlab-34.10.0.zip",
+    "hash": "27ec3a1830be81d6d77c9bab6400b408b12a38bb4fd80e5e08ed190c4cbb1648",
     "installer": {
         "script": [
             "Copy-Item (Join-Path (Find-BucketDirectory $bucket -Root) \"scripts\\install-fonts.ps1\") $dir -ErrorAction Stop",
