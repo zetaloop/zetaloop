@@ -5,14 +5,14 @@
 }:
 
 let
-  version = "34.9.2";
+  version = "34.10.0";
 in
 mkFont {
   pname = "font-iosevka-etoile";
   inherit version;
   src = fetchurl {
     url = "https://github.com/be5invis/Iosevka/releases/download/v${version}/SuperTTC-IosevkaEtoile-${version}.zip";
-    hash = "sha256-ZHZUxlXXSQfnLkyqVLLev3Bter35ha/aVAW3iS1wocQ=";
+    hash = "sha256-441QIeMAXjHvzLbjtPHl9boosn7O5oTaHlzRa33IlTs=";
   };
 
   meta = {
