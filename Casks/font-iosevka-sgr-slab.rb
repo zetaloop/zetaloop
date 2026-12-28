@@ -1,6 +1,6 @@
 cask "font-iosevka-sgr-slab" do
-  version "34.9.2"
-  sha256 "e0db21257ba6a5de0dc89e3954a608d61424f4a6adb3b9b8e33fe3c922d81ae4"
+  version "34.10.0"
+  sha256 "27ec3a1830be81d6d77c9bab6400b408b12a38bb4fd80e5e08ed190c4cbb1648"
 
   url "https://github.com/be5invis/Iosevka/releases/download/v#{version}/SuperTTC-SGr-IosevkaSlab-#{version}.zip"
   name "Iosevka Slab"
