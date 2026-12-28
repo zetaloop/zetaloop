@@ -1,10 +1,10 @@
 {
-    "version": "34.9.2",
+    "version": "34.10.0",
     "description": "Terminal-spacing monospaced variant of Iosevka",
     "homepage": "https://typeof.net/Iosevka/",
     "license": "OFL-1.1",
-    "url": "https://github.com/be5invis/Iosevka/releases/download/v34.9.2/SuperTTC-SGr-IosevkaTerm-34.9.2.zip",
-    "hash": "e79ae367e9938460e31852b66bead8caa207fb91a6755b21537380d468a1720f",
+    "url": "https://github.com/be5invis/Iosevka/releases/download/v34.10.0/SuperTTC-SGr-IosevkaTerm-34.10.0.zip",
+    "hash": "b82198e49ad65ba2cef089e46c1543f3a59c78093fd64a7d04bd486e88a00a5c",
     "installer": {
         "script": [
             "Copy-Item (Join-Path (Find-BucketDirectory $bucket -Root) \"scripts\\install-fonts.ps1\") $dir -ErrorAction Stop",
