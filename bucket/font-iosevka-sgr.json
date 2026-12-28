@@ -1,10 +1,10 @@
 {
-    "version": "34.9.2",
+    "version": "34.10.0",
     "description": "Slender monospaced coding font",
     "homepage": "https://typeof.net/Iosevka/",
     "license": "OFL-1.1",
-    "url": "https://github.com/be5invis/Iosevka/releases/download/v34.9.2/SuperTTC-SGr-Iosevka-34.9.2.zip",
-    "hash": "4f5eaf3a1bdfa4fe49debb41ba754cb17a302846b43ba27ec118963cf41b1460",
+    "url": "https://github.com/be5invis/Iosevka/releases/download/v34.10.0/SuperTTC-SGr-Iosevka-34.10.0.zip",
+    "hash": "7beb8bbf68ca97f0b6472b6c1fb99def4ddd23514fcde7c091f8ea03b47ca4da",
     "installer": {
         "script": [
             "Copy-Item (Join-Path (Find-BucketDirectory $bucket -Root) \"scripts\\install-fonts.ps1\") $dir -ErrorAction Stop",
