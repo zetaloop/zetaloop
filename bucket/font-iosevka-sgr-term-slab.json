@@ -1,10 +1,10 @@
 {
-    "version": "34.9.2",
+    "version": "34.10.0",
     "description": "Terminal-spacing slab-serif variant of Iosevka",
     "homepage": "https://typeof.net/Iosevka/",
     "license": "OFL-1.1",
-    "url": "https://github.com/be5invis/Iosevka/releases/download/v34.9.2/SuperTTC-SGr-IosevkaTermSlab-34.9.2.zip",
-    "hash": "febc775dbea630e41139726041e3dcf97ad8dc63a95df7354471e28d50dd0dac",
+    "url": "https://github.com/be5invis/Iosevka/releases/download/v34.10.0/SuperTTC-SGr-IosevkaTermSlab-34.10.0.zip",
+    "hash": "aa54f1c7c6d5ff770565cff2ecaf5091d3aede93dbb487c2b551bec524bb4c12",
     "installer": {
         "script": [
             "Copy-Item (Join-Path (Find-BucketDirectory $bucket -Root) \"scripts\\install-fonts.ps1\") $dir -ErrorAction Stop",
