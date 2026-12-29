@@ -1,12 +1,12 @@
 {
-    "version": "0.1.4",
+    "version": "0.2.0",
     "description": "Fix command-line arguments passed to MSYS2",
     "homepage": "https://github.com/zetaloop/msys2-argv-fix",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/zetaloop/msys2-argv-fix/releases/download/v0.1.4/msys2-argv-fix.dll",
-            "hash": "93cd5c8fb1fb125e8d2a02b6d46f0bb649972521a32452335147a39818ddf210"
+            "url": "https://github.com/zetaloop/msys2-argv-fix/releases/download/v0.2.0/msys2-argv-fix.dll",
+            "hash": "2c4e25cf52a987606a95f8a603c83ab4046c1f453bda85b4fdcc4b0b728d2996"
         }
     },
     "pre_install": "if ([Runtime.InteropServices.RuntimeInformation]::OSArchitecture -eq 'Arm64') { abort \"MSYS2 does not publish an ARM64 runtime.\" }",
