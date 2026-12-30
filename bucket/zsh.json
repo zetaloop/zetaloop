@@ -1,13 +1,13 @@
 {
-    "version": "5.9.2-1",
+    "version": "5.9.3-1",
     "description": "Z shell for Git for Windows",
     "homepage": "https://www.zsh.org/",
     "license": "Zsh",
     "depends": "main/git",
     "architecture": {
         "64bit": {
-            "url": "https://mirror.msys2.org/msys/x86_64/zsh-5.9.2-1-x86_64.pkg.tar.zst",
-            "hash": "9a134200a152d90a0f1820d6aa74c3369d8539c068b523852549d74b16739fa8"
+            "url": "https://mirror.msys2.org/msys/x86_64/zsh-5.9.3-1-x86_64.pkg.tar.zst",
+            "hash": "91cfa26fbc46aac242947522e2a0ca2c0af41dcd2fe36768054a3124f5a1dfce"
         }
     },
     "pre_install": [
