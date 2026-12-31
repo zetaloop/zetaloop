@@ -2,7 +2,7 @@ cask "font-maple-mono-normal-nf-cn" do
   version "7.9"
   sha256 "24aeb14ed756d78b112e6692ea02c669e16afaa0f01e7bfdbb37d2e63fa45fa7"
 
-  url "https://github.com/subframe7536/maple-font/releases/download/v#{version}/MapleMonoNormal-NF-CN.zip"
+  url "https://github.com/subframe7536/maple-font/releases/download/v#{version}/MapleMonoNormal-NF-CN-VF.zip"
   name "Maple Mono Normal NF CN"
   desc "Rounded coding font with standard letterforms, Nerd Fonts, and CJK"
   homepage "https://font.subf.dev/"

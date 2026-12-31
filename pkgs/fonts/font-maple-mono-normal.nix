@@ -11,7 +11,7 @@ mkFont {
   pname = "font-maple-mono-normal";
   inherit version;
   src = fetchurl {
-    url = "https://github.com/subframe7536/maple-font/releases/download/v${version}/MapleMonoNormal-Variable.zip";
+    url = "https://github.com/subframe7536/maple-font/releases/download/v${version}/MapleMonoNormal-VF.zip";
     hash = "sha256-1ud9zOHF1oY2OS/U13pCLnRgLDH0Zd5j1eIiMB/F9jc=";
   };
 

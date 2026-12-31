@@ -18,6 +18,6 @@
         "github": "https://github.com/subframe7536/maple-font"
     },
     "autoupdate": {
-        "url": "https://github.com/subframe7536/maple-font/releases/download/v$version/MapleMono-Variable.zip"
+        "url": "https://github.com/subframe7536/maple-font/releases/download/v$version/MapleMono-VF.zip"
     }
 }
