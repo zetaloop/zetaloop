@@ -5,14 +5,14 @@
 }:
 
 let
-  version = "7.9";
+  version = "8.0";
 in
 mkFont {
   pname = "font-maple-mono";
   inherit version;
   src = fetchurl {
     url = "https://github.com/subframe7536/maple-font/releases/download/v${version}/MapleMono-VF.zip";
-    hash = "sha256-ueV2d8xOwGnOF4vZZdZs0UvSbBLjfYnXhv+Vkzm/jJM=";
+    hash = "sha256-QWCGwofPQwYN38S6WaSB6ZGm+xAJ48K6rIyE28VD55c=";
   };
 
   meta = {
