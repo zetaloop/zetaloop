@@ -5,14 +5,14 @@
 }:
 
 let
-  version = "7.9";
+  version = "8.0";
 in
 mkFont {
   pname = "font-maple-mono-normal-nf-cn";
   inherit version;
   src = fetchurl {
     url = "https://github.com/subframe7536/maple-font/releases/download/v${version}/MapleMonoNormal-NF-CN-VF.zip";
-    hash = "sha256-JK6xTtdW14sRLmaS6gLGaeFq+qDwHnv9uzfS5j+kX6c=";
+    hash = "sha256-rSMqmeLQjStmB95OAeRr4RzrHb/hnsq8n0UMFy3/lC4=";
   };
 
   meta = {
