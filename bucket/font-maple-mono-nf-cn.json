@@ -1,10 +1,10 @@
 {
-    "version": "8.0",
+    "version": "8.1",
     "description": "Rounded monospaced font with Nerd Fonts and CJK glyphs",
     "homepage": "https://font.subf.dev/",
     "license": "OFL-1.1",
-    "url": "https://github.com/subframe7536/maple-font/releases/download/v8.0/MapleMono-NF-CN-VF.zip",
-    "hash": "b11c78324a16478c7080473f1968f7c6a104e4b8a50aee764e41ec3679b682bc",
+    "url": "https://github.com/subframe7536/maple-font/releases/download/v8.1/MapleMono-NF-CN-VF.zip",
+    "hash": "433984a787ce7319954c395a14c89d1f969adfdf79e3c18be9d80a695a72e702",
     "installer": {
         "script": [
             "Copy-Item (Join-Path (Find-BucketDirectory $bucket -Root) \"scripts\\install-fonts.ps1\") $dir -ErrorAction Stop",
