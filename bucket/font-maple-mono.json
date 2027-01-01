@@ -1,10 +1,10 @@
 {
-    "version": "8.0",
+    "version": "8.1",
     "description": "Rounded monospaced coding font with ligatures",
     "homepage": "https://font.subf.dev/",
     "license": "OFL-1.1",
-    "url": "https://github.com/subframe7536/maple-font/releases/download/v8.0/MapleMono-VF.zip",
-    "hash": "416086c287cf43060ddfc4ba59a481e991a6fb1009e3c2baac8c84dbc543e797",
+    "url": "https://github.com/subframe7536/maple-font/releases/download/v8.1/MapleMono-VF.zip",
+    "hash": "e9c35334e5e68894d26331794df29c8e80cd57b939e47b7a6507916094eb3624",
     "installer": {
         "script": [
             "Copy-Item (Join-Path (Find-BucketDirectory $bucket -Root) \"scripts\\install-fonts.ps1\") $dir -ErrorAction Stop",
