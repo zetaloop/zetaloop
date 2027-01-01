@@ -1,10 +1,10 @@
 {
-    "version": "8.0",
+    "version": "8.1",
     "description": "Rounded coding font with standard letterforms and ligatures",
     "homepage": "https://font.subf.dev/",
     "license": "OFL-1.1",
-    "url": "https://github.com/subframe7536/maple-font/releases/download/v8.0/MapleMonoNormal-VF.zip",
-    "hash": "512d33135508166b58148c6b989aedaf8f29452b98aca170ce32af6fb243630f",
+    "url": "https://github.com/subframe7536/maple-font/releases/download/v8.1/MapleMonoNormal-VF.zip",
+    "hash": "24a859a046d315cf35053bcd0044535675f4dd2326d3ff8e28218362c1535aa7",
     "installer": {
         "script": [
             "Copy-Item (Join-Path (Find-BucketDirectory $bucket -Root) \"scripts\\install-fonts.ps1\") $dir -ErrorAction Stop",
