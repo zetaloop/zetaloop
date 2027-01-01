@@ -1,10 +1,10 @@
 {
-    "version": "8.0",
+    "version": "8.1",
     "description": "Rounded coding font with standard letterforms, Nerd Fonts, and CJK",
     "homepage": "https://font.subf.dev/",
     "license": "OFL-1.1",
-    "url": "https://github.com/subframe7536/maple-font/releases/download/v8.0/MapleMonoNormal-NF-CN-VF.zip",
-    "hash": "ad232a99e2d08d2b6607de4e01e46be11ceb1dbfe19ecabc9f450c172dff942e",
+    "url": "https://github.com/subframe7536/maple-font/releases/download/v8.1/MapleMonoNormal-NF-CN-VF.zip",
+    "hash": "b80c05aeeebbf6944bba329a6e1c0db1ac7f690400025f4e1d3fb5ebb9f5b36a",
     "installer": {
         "script": [
             "Copy-Item (Join-Path (Find-BucketDirectory $bucket -Root) \"scripts\\install-fonts.ps1\") $dir -ErrorAction Stop",
